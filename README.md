@@ -61,7 +61,7 @@ On Windows, with Python from python.org, `py -m pip install hydroff-1.0.0-py3-no
 
 [Manual §2](docs/manual.md#2-installation) explains each step, what to do in a new terminal, how to run Python code and the examples, and how to update or remove hydroff.
 
-hydroff is tested on Linux and Windows with Python 3.11 to 3.13 and python-flint 0.6 to 0.9. It is expected to work on macOS, where python-flint provides wheels, but has not yet been tested there.
+hydroff is tested on Linux, Windows and macOS (Apple silicon and Intel) with Python 3.11 to 3.13 and python-flint 0.6 to 0.9.
 
 ## Quick start
 

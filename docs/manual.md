@@ -6,7 +6,7 @@ It also computes operator form factors: the overlaps of e^{i q·r} with the mome
 
 All sums are done in exact rational arithmetic. Every printed number therefore comes with a rigorous error bound, and results stay correct for large principal quantum numbers.
 
-Version 1.0.0. It needs Python ≥ 3.11 and [python-flint](https://python-flint.readthedocs.io/) ≥ 0.6. It is tested on Linux and Windows with Python 3.11–3.13 and python-flint 0.6–0.9, and expected to work on macOS, where it has not yet been tested.
+Version 1.0.0. It needs Python ≥ 3.11 and [python-flint](https://python-flint.readthedocs.io/) ≥ 0.6. It is tested on Linux, Windows and macOS (Apple silicon and Intel) with Python 3.11–3.13 and python-flint 0.6–0.9.
 
 ## 1. What is computed
 
@@ -452,7 +452,7 @@ Every result met its target, and results at different digits agree within their 
 - **Inputs.** Only dimensionless ρ and q are accepted. There is no adapter from masses, Z or MeV, and no propagation of physical input uncertainty: the inputs are taken as exact nominal values.
 - **Conventions.** Spherical harmonics have the Condon–Shortley phase. For odd l1 + l2 the aligned F is purely imaginary; programs that print a real number for such transitions print the coefficient of i. Programs that put the quantization axis perpendicular to q correspond to `form_factor_general` evaluated at θ = π/2.
 - **Large n.** Runtime and memory grow polynomially with n, through rational numbers with many digits. Tested to n = 300, where a transition took at most 16 s and 310 MiB on the development machine (`validation/scaling.py`); longer decimal inputs for ρ and q cost more. Single transitions were run to n = 2000 on one core (`validation/dewangan_classes.py`): ns → (n+1)s took 12 min at n = 2000, and a general transition 22 min at n = 1000. At such n, set the hypergeometric cache limit to 0 (§9).
-- **Platform.** Tested on Linux and Windows with Python 3.11–3.13 and python-flint 0.6–0.9 (0.7 or later on Python 3.13). Expected to work on macOS, where python-flint provides wheels, but not yet tested there.
+- **Platform.** Tested on Linux, Windows and macOS (Apple silicon and Intel) with Python 3.11–3.13 and python-flint 0.6–0.9 (0.7 or later on Python 3.13).
 - **Angles.** Evaluation at angles given as floats uses their binary values. Write multiples of π as strings such as `"pi/3"` to get them exactly.
 - **Operator form factors.** The available operators are the momentum, r^k for k ≥ −1, and p²; the second-derivative tensor and higher derivatives are not provided (§7). The reductions use the nonrelativistic point-nucleus Schrödinger equation of each state, which is the model's own.
 
