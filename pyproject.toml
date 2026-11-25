@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydroff"
+dynamic = ["version"]  # from hydroff.__version__, so the two cannot disagree
+description = "Hydrogenic discrete-to-discrete atomic form factors with unequal masses, in exact arithmetic with rigorous error bounds"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Nuzhat Anjum"},
+    {name = "Andrzej Czarnecki"},
+    {name = "Artem O. Davydov"},
+    {name = "Monica Figueroa"},
+    {name = "Ting Gao"},
+    {name = "Mohammad Rashid Taher"},
+]
+requires-python = ">=3.11"
+dependencies = ["python-flint>=0.6"]
+keywords = ["atomic form factor", "hydrogen-like atom", "exact arithmetic", "ball arithmetic",
+            "Rydberg states", "exotic atoms"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://github.com/czar-group/hydroff"
+Documentation = "https://github.com/czar-group/hydroff/blob/main/docs/manual.md"
+Releases = "https://github.com/czar-group/hydroff/releases"
+Issues = "https://github.com/czar-group/hydroff/issues"
+
+[project.optional-dependencies]
+test = ["pytest", "mpmath"]
+
+[project.scripts]
+hydroff = "hydroff.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "hydroff.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: numerical-integration cross-checks taking more than a few seconds"]

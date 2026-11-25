@@ -1,0 +1,92 @@
+{
+ "environment": {
+  "hydroff_version": "0.2.0",
+  "python_flint_version": "0.9.0",
+  "python_version": "3.12.3",
+  "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "flint_threads": 1,
+  "created_utc": "2026-10-24T18:32:10+00:00",
+  "peak_memory_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss"
+ },
+ "note": "How strongly the bound-state overlap sum depends on Z_eff (a sensitivity test for the decay-rate stage).\n\nFor a pion in state (n1, l1, m1) this sums S = sum_f (1/4pi) int |F_if(Q)|^2 dOmega over the bound\nmuon states n2 <= 25, exactly, for Z_eff = 2 and Z_eff = 1, at a single fixed kick: the bound -> bound\nkinematics of the physics report, rho = mu_pi/mu_mu = 1.30937 and q = 16.72 (Z = 2) or 33.44 (Z = 1).\nBy closure the sum over all final states, continuum included, is 1.  S is the sudden-approximation\noverlap sum, NOT a branching fraction: the physical rate needs channel-dependent factors K_if\n(phase space, neutrino energy per channel, weak-operator structure) not derived here.  Z_eff = 1 and\n2 are sensitivity tests, not guaranteed bounds.\n\nRun from hydroff/:  ../.venv/bin/python validation/zeff_bracket.py\n",
+ "rows": [
+  {
+   "initial": [
+    16,
+    15,
+    0
+   ],
+   "Z_eff": 2,
+   "rho": "1.30937",
+   "q": "16.72",
+   "overlap_sum_n2_le_20": "5.1063737443105e-76 (|error| <= 3.3e-90)",
+   "overlap_sum_n2_le_25": "5.1084350662261e-76 (|error| <= 1.6e-90)",
+   "seconds": 7.87
+  },
+  {
+   "initial": [
+    16,
+    15,
+    0
+   ],
+   "Z_eff": 1,
+   "rho": "1.30937",
+   "q": "33.44",
+   "overlap_sum_n2_le_20": "1.9410571751676e-87 (|error| <= 3.8e-101)",
+   "overlap_sum_n2_le_25": "1.9417618932233e-87 (|error| <= 1.5e-101)",
+   "seconds": 7.82
+  },
+  {
+   "initial": [
+    17,
+    16,
+    0
+   ],
+   "Z_eff": 2,
+   "rho": "1.30937",
+   "q": "16.72",
+   "overlap_sum_n2_le_20": "3.4855761461842e-81 (|error| <= 2.4e-95)",
+   "overlap_sum_n2_le_25": "3.4870013891380e-81 (|error| <= 2.5e-95)",
+   "seconds": 8.36
+  },
+  {
+   "initial": [
+    17,
+    16,
+    0
+   ],
+   "Z_eff": 1,
+   "rho": "1.30937",
+   "q": "33.44",
+   "overlap_sum_n2_le_20": "3.3166574890961e-93 (|error| <= 2.8e-107)",
+   "overlap_sum_n2_le_25": "3.3178657196172e-93 (|error| <= 4.3e-107)",
+   "seconds": 8.43
+  },
+  {
+   "initial": [
+    16,
+    0,
+    0
+   ],
+   "Z_eff": 2,
+   "rho": "1.30937",
+   "q": "16.72",
+   "overlap_sum_n2_le_20": "4.1270568802915e-12 (|error| <= 4.0e-26)",
+   "overlap_sum_n2_le_25": "4.1285191360984e-12 (|error| <= 8.7e-27)",
+   "seconds": 2.25
+  },
+  {
+   "initial": [
+    16,
+    0,
+    0
+   ],
+   "Z_eff": 1,
+   "rho": "1.30937",
+   "q": "33.44",
+   "overlap_sum_n2_le_20": "1.6500273150053e-14 (|error| <= 3.5e-28)",
+   "overlap_sum_n2_le_25": "1.6506067245335e-14 (|error| <= 1.8e-29)",
+   "seconds": 2.26
+  }
+ ]
+}

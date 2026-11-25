@@ -1,0 +1,11 @@
+# Everything a reader of the paper needs, besides the package itself: the manual, the examples (with a
+# sample input and its output), the tests with their reference data, and the validation and benchmark
+# scripts with their stored results of every version, since the paper and the manual cite
+# results of earlier versions.
+include LICENSE README.md
+graft docs
+graft examples
+graft tests
+graft benchmarks
+recursive-include validation *.py *.md *.json
+global-exclude __pycache__ *.py[cod] .DS_Store

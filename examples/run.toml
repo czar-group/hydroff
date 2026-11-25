@@ -1,0 +1,31 @@
+# Example configuration (sample input).  Run from the package root:
+#   hydroff examples/run.toml -o run.json
+# examples/run_output.json is its output with hydroff 1.0.0 (the sample output); only the timings
+# and the creation date change from run to run.
+
+[parameters]
+rho = "1.31"            # a2/a1; strings or TOML numbers, both read as exact decimals
+q = ["0.66", "2", 15]   # |Q| a1 / hbar; a list runs every value
+
+[accuracy]
+digits = 10             # relative accuracy: |error| <= 10^-digits * |value|
+# abs_floor = "1e-60"   # optional absolute floor; the default 0 means purely relative
+
+[run]
+targets = ["form_factor_aligned", "form_factor_general"]  # default: form_factor_aligned only
+# Operator form factors (manual section 7) are added on request, for example:
+# targets = ["form_factor_general", "gradient", "kinetic"]
+# radial_powers = [-1, 2]   # <f| exp(i q.r) r^k |i> for each k >= -1
+workers = 1             # worker processes; keep workers x flint_threads within your cores
+flint_threads = 1       # FLINT threads per worker
+# hypergeometric_cache = 0  # sequences kept per worker (default 4096); 0 saves memory for single large-n transitions
+include_exact = false   # true adds the exact algebraic form of every value
+
+[[transition]]
+initial = [3, 2, 1]
+final = [2, 1, 1]
+
+[[sweep]]               # all final states with n2 in [1, 3] (l2 and m2 default to "all")
+initial = [2, 1, 0]
+n2 = [1, 3]
+m2 = "aligned"          # "all", "aligned" (m2 = m1), or a list of values

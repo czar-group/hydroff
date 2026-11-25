@@ -1,0 +1,43 @@
+# Attaches the wheel and the sdist to each published GitHub release, so users can pip install the
+# wheel or its URL (README, Installation). hydroff is not on PyPI.
+#
+# Like tests.yml, this runs only once this folder is the root of the public repository, and it is
+# untested until then. Publish a release only after tests.yml has passed on its commit. The release
+# tag must be "v" followed by hydroff.__version__, for example v1.0.0.
+name: release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write  # to attach files to the release
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the wheel and the sdist
+        run: |
+          python -m pip install --upgrade pip build
+          python -m build
+          ls -l dist
+      - name: Install the wheel in a fresh environment and check it
+        run: |
+          python -m venv /tmp/check
+          /tmp/check/bin/python -m pip install dist/*.whl
+          version=$(cd /tmp && /tmp/check/bin/python -c "import hydroff; print(hydroff.__version__)")
+          if [ "v$version" != "$TAG" ]; then
+            echo "The tag $TAG does not match hydroff $version"; exit 1
+          fi
+          /tmp/check/bin/hydroff examples/run.toml -o /tmp/run.json --workers 2
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" dist/* --repo "$GITHUB_REPOSITORY"

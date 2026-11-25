@@ -1,0 +1,50 @@
+# Tests on Linux, Windows and macOS (Intel and Apple silicon).
+#
+# This folder becomes the root of the public hydroff repository, where this workflow runs on
+# every push and pull request. Inside the private development repository it is inactive, because
+# GitHub reads workflows only from the repository root.
+#
+# The runner labels follow GitHub's list at the time of writing; if one is retired, replace it
+# with its successor (for example another macOS Intel image).
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: ${{ matrix.os }}, Python ${{ matrix.python }}, python-flint ${{ matrix.flint }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest, macos-15-intel]
+        python: ["3.11", "3.12", "3.13"]
+        flint: ["latest"]
+        include:
+          # the declared minimum: python-flint 0.6.0 has wheels up to Python 3.12
+          - {os: ubuntu-latest, python: "3.11", flint: "0.6.0"}
+          - {os: macos-latest, python: "3.12", flint: "0.6.0"}
+          - {os: windows-latest, python: "3.12", flint: "0.6.0"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        shell: bash
+        run: |
+          python -m pip install --upgrade pip
+          if [ "${{ matrix.flint }}" != "latest" ]; then
+            python -m pip install "python-flint==${{ matrix.flint }}"
+          fi
+          python -m pip install ".[test]"
+          python -c "import flint, hydroff; print('hydroff', hydroff.__version__, 'python-flint', flint.__version__)"
+      - name: Package tests
+        run: python -m pytest -q -p no:cacheprovider tests
+      - name: Example tests
+        run: python -m pytest -q -p no:cacheprovider examples/decay_rate
+      - name: Configuration example
+        run: hydroff examples/run.toml -o run.json --workers 2

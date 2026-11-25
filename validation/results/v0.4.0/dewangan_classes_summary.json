@@ -1,0 +1,721 @@
+{
+ "fit": "c n^b through the two largest measured n of each series",
+ "baseline_mib": 26.0,
+ "series": [
+  {
+   "series": [
+    "circular",
+    "1",
+    "0.1",
+    "n'=n+1, theta=pi/2, default cache"
+   ],
+   "measured": [
+    {
+     "n": 50,
+     "seconds": 0.0346,
+     "peak_rss_mib": 28.8,
+     "largest_coefficient_bits": 3210,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 100,
+     "seconds": 0.1961,
+     "peak_rss_mib": 37.6,
+     "largest_coefficient_bits": 8178,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 200,
+     "seconds": 1.7911,
+     "peak_rss_mib": 101.9,
+     "largest_coefficient_bits": 19110,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 300,
+     "seconds": 7.0367,
+     "peak_rss_mib": 279.7,
+     "largest_coefficient_bits": 31117,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 500,
+     "seconds": 44.2597,
+     "peak_rss_mib": 1239.4,
+     "largest_coefficient_bits": 57011,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    },
+    {
+     "n": 700,
+     "seconds": 153.069,
+     "peak_rss_mib": 3465.3,
+     "largest_coefficient_bits": 84652,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ],
+   "time_exponent": 3.69,
+   "extrapolated": [
+    {
+     "n": 1000,
+     "seconds": 570.3,
+     "peak_rss_mib": 10404.0
+    },
+    {
+     "n": 1500,
+     "seconds": 2543.9,
+     "peak_rss_mib": 36447.0
+    },
+    {
+     "n": 2000,
+     "seconds": 7349.1,
+     "peak_rss_mib": 88783.0
+    }
+   ],
+   "memory_exponent_above_baseline": 3.1
+  },
+  {
+   "series": [
+    "circular",
+    "1",
+    "0.1",
+    "n'=n+1, theta=pi/2, one H sequence"
+   ],
+   "measured": [
+    {
+     "n": 700,
+     "seconds": 149.7627,
+     "peak_rss_mib": 115.8,
+     "largest_coefficient_bits": 84652,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 1000,
+     "seconds": 577.5307,
+     "peak_rss_mib": 204.6,
+     "largest_coefficient_bits": 128054,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 1500,
+     "seconds": 2785.5892,
+     "peak_rss_mib": 415.7,
+     "largest_coefficient_bits": 204467,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ],
+   "time_exponent": 3.88,
+   "extrapolated": [
+    {
+     "n": 2000,
+     "seconds": 8506.6,
+     "peak_rss_mib": 704.0
+    }
+   ],
+   "memory_exponent_above_baseline": 1.92,
+   "timed_out": [
+    {
+     "n": 2000,
+     "seconds_at_least": 5100.0,
+     "source": "dewangan_classes.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "general",
+    "1",
+    "0.1",
+    "n'=n+1, default cache"
+   ],
+   "measured": [
+    {
+     "n": 50,
+     "seconds": 0.0344,
+     "peak_rss_mib": 27.8,
+     "largest_coefficient_bits": 3170,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 100,
+     "seconds": 0.3028,
+     "peak_rss_mib": 34.6,
+     "largest_coefficient_bits": 8198,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 200,
+     "seconds": 3.2263,
+     "peak_rss_mib": 87.9,
+     "largest_coefficient_bits": 19465,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 300,
+     "seconds": 13.8974,
+     "peak_rss_mib": 234.8,
+     "largest_coefficient_bits": 31868,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 500,
+     "seconds": 91.9327,
+     "peak_rss_mib": 1034.2,
+     "largest_coefficient_bits": 58568,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    },
+    {
+     "n": 700,
+     "seconds": 329.8567,
+     "peak_rss_mib": 2893.8,
+     "largest_coefficient_bits": 87159,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ],
+   "time_exponent": 3.8,
+   "extrapolated": [
+    {
+     "n": 1000,
+     "seconds": 1277.9,
+     "peak_rss_mib": 8712.0
+    },
+    {
+     "n": 1500,
+     "seconds": 5958.3,
+     "peak_rss_mib": 30639.0
+    },
+    {
+     "n": 2000,
+     "seconds": 17763.2,
+     "peak_rss_mib": 74856.0
+    }
+   ],
+   "memory_exponent_above_baseline": 3.11
+  },
+  {
+   "series": [
+    "general",
+    "1",
+    "0.1",
+    "n'=n+1, one H sequence"
+   ],
+   "measured": [
+    {
+     "n": 200,
+     "seconds": 3.1376,
+     "peak_rss_mib": 29.7,
+     "largest_coefficient_bits": 19465,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 700,
+     "seconds": 322.7486,
+     "peak_rss_mib": 62.5,
+     "largest_coefficient_bits": 87159,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 1000,
+     "seconds": 1294.8011,
+     "peak_rss_mib": 101.5,
+     "largest_coefficient_bits": 132297,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ],
+   "time_exponent": 3.89,
+   "extrapolated": [
+    {
+     "n": 1500,
+     "seconds": 6281.6,
+     "peak_rss_mib": 198.0
+    },
+    {
+     "n": 2000,
+     "seconds": 19262.2,
+     "peak_rss_mib": 336.0
+    }
+   ],
+   "memory_exponent_above_baseline": 2.04,
+   "timed_out": [
+    {
+     "n": 1500,
+     "seconds_at_least": 5100.0,
+     "source": "dewangan_classes.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "general",
+    "1",
+    "0.1",
+    "n'=n+1, theta=pi/3, default cache"
+   ],
+   "measured": [
+    {
+     "n": 500,
+     "seconds": 93.5347,
+     "peak_rss_mib": 1034.7,
+     "largest_coefficient_bits": 59797,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "general",
+    "1",
+    "0.1",
+    "n'=n+1, theta=pi/3, one H sequence"
+   ],
+   "measured": [
+    {
+     "n": 1000,
+     "seconds": 1299.6882,
+     "peak_rss_mib": 107.1,
+     "largest_coefficient_bits": 134809,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "general",
+    "1.31",
+    "0.1",
+    "n'=n+1, default cache"
+   ],
+   "measured": [
+    {
+     "n": 500,
+     "seconds": 168.8039,
+     "peak_rss_mib": 1556.2,
+     "largest_coefficient_bits": 86608,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "general",
+    "1.31",
+    "0.1",
+    "n'=n+1, one H sequence"
+   ],
+   "measured": [
+    {
+     "n": 1000,
+     "seconds": 2196.2985,
+     "peak_rss_mib": 117.2,
+     "largest_coefficient_bits": 188394,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "ns",
+    "1",
+    "0.001",
+    "n'=n+1, default cache"
+   ],
+   "measured": [
+    {
+     "n": 1000,
+     "seconds": 58.2562,
+     "peak_rss_mib": 63.8,
+     "largest_coefficient_bits": 85039,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 2000,
+     "seconds": 697.0667,
+     "peak_rss_mib": 193.7,
+     "largest_coefficient_bits": 190140,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ],
+   "time_exponent": 3.58,
+   "extrapolated": [],
+   "memory_exponent_above_baseline": 2.15
+  },
+  {
+   "series": [
+    "ns",
+    "1",
+    "0.1",
+    "n'=2000, default cache"
+   ],
+   "measured": [
+    {
+     "n": 1,
+     "seconds": 1.8456,
+     "peak_rss_mib": 62.1,
+     "largest_coefficient_bits": 87809,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "ns",
+    "1",
+    "0.1",
+    "n'=2n, default cache"
+   ],
+   "measured": [
+    {
+     "n": 1000,
+     "seconds": 101.8757,
+     "peak_rss_mib": 87.4,
+     "largest_coefficient_bits": 91702,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    }
+   ]
+  },
+  {
+   "series": [
+    "ns",
+    "1",
+    "0.1",
+    "n'=n+1, default cache"
+   ],
+   "measured": [
+    {
+     "n": 100,
+     "seconds": 0.0401,
+     "peak_rss_mib": 26.7,
+     "largest_coefficient_bits": 8013,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 200,
+     "seconds": 0.2798,
+     "peak_rss_mib": 28.7,
+     "largest_coefficient_bits": 19195,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 400,
+     "seconds": 2.6033,
+     "peak_rss_mib": 33.8,
+     "largest_coefficient_bits": 44730,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 500,
+     "seconds": 5.6874,
+     "peak_rss_mib": 38.2,
+     "largest_coefficient_bits": 58468,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 1000,
+     "seconds": 59.2117,
+     "peak_rss_mib": 77.9,
+     "largest_coefficient_bits": 132926,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 1500,
+     "seconds": 249.9472,
+     "peak_rss_mib": 137.6,
+     "largest_coefficient_bits": 213371,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 2000,
+     "seconds": 703.927,
+     "peak_rss_mib": 253.5,
+     "largest_coefficient_bits": 297807,
+     "transitions": null,
+     "target_met": true,
+     "target_unmet": null,
+     "source": "dewangan_classes_part2.json"
+    }
+   ],
+   "time_exponent": 3.6,
+   "extrapolated": [],
+   "memory_exponent_above_baseline": 2.48
+  },
+  {
+   "series": [
+    "parabolic",
+    "1",
+    "0.1",
+    "components"
+   ],
+   "measured": [
+    {
+     "n": 5,
+     "seconds": 0.0056,
+     "peak_rss_mib": 26.8,
+     "largest_coefficient_bits": null,
+     "transitions": 30,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 10,
+     "seconds": 0.0381,
+     "peak_rss_mib": 27.1,
+     "largest_coefficient_bits": null,
+     "transitions": 110,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 15,
+     "seconds": 0.1412,
+     "peak_rss_mib": 28.5,
+     "largest_coefficient_bits": null,
+     "transitions": 240,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes_pilot.json"
+    },
+    {
+     "n": 20,
+     "seconds": 0.4394,
+     "peak_rss_mib": 31.0,
+     "largest_coefficient_bits": null,
+     "transitions": 420,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 30,
+     "seconds": 2.469,
+     "peak_rss_mib": 43.1,
+     "largest_coefficient_bits": null,
+     "transitions": 930,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 40,
+     "seconds": 9.9433,
+     "peak_rss_mib": 75.3,
+     "largest_coefficient_bits": null,
+     "transitions": 1640,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 60,
+     "seconds": 77.7907,
+     "peak_rss_mib": 218.9,
+     "largest_coefficient_bits": null,
+     "transitions": 3660,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes.json"
+    },
+    {
+     "n": 80,
+     "seconds": 291.1543,
+     "peak_rss_mib": 370.5,
+     "largest_coefficient_bits": null,
+     "transitions": 6480,
+     "target_met": null,
+     "target_unmet": 0,
+     "source": "dewangan_classes.json"
+    }
+   ],
+   "time_exponent": 4.59,
+   "extrapolated": [
+    {
+     "n": 100,
+     "seconds": 810.5,
+     "peak_rss_mib": 566.0
+    },
+    {
+     "n": 300,
+     "seconds": 125219.3,
+     "peak_rss_mib": 4973.0
+    },
+    {
+     "n": 1000,
+     "seconds": 31371909.5,
+     "peak_rss_mib": 56052.0
+    },
+    {
+     "n": 2000,
+     "seconds": 754414811.6,
+     "peak_rss_mib": 226604.0
+    }
+   ],
+   "memory_exponent_above_baseline": 2.02
+  }
+ ],
+ "not_ok": [
+  {
+   "kind": "circular",
+   "initial": [
+    200,
+    199,
+    199
+   ],
+   "final": [
+    201,
+    200,
+    200
+   ],
+   "rho": "1",
+   "q": "0.1",
+   "theta": "pi/2",
+   "status": "failed",
+   "error": "ValueError: man_exp requires an exact, finite value",
+   "seconds_until_failure": 2.0,
+   "cap_mib": 2000,
+   "wall_seconds_including_start": 1.98,
+   "source": "dewangan_classes_pilot.json",
+   "superseded_by_a_successful_run": true
+  },
+  {
+   "kind": "circular",
+   "initial": [
+    2000,
+    1999,
+    1999
+   ],
+   "final": [
+    2001,
+    2000,
+    2000
+   ],
+   "rho": "1",
+   "q": "0.1",
+   "theta": "pi/2",
+   "h_cache_limit": 1,
+   "status": "timeout",
+   "seconds_at_least": 5100.0,
+   "cap_mib": 3000,
+   "wall_seconds_including_start": 5100.13,
+   "source": "dewangan_classes.json",
+   "superseded_by_a_successful_run": false
+  },
+  {
+   "kind": "general",
+   "initial": [
+    1500,
+    750,
+    0
+   ],
+   "final": [
+    1501,
+    751,
+    0
+   ],
+   "rho": "1",
+   "q": "0.1",
+   "h_cache_limit": 1,
+   "status": "timeout",
+   "seconds_at_least": 5100.0,
+   "cap_mib": 2500,
+   "wall_seconds_including_start": 5100.14,
+   "source": "dewangan_classes.json",
+   "superseded_by_a_successful_run": false
+  }
+ ]
+}

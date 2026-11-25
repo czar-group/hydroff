@@ -1,0 +1,1178 @@
+{
+ "hydroff_version": "1.0.0",
+ "python_flint_version": "0.9.0",
+ "python_version": "3.12.3",
+ "created_utc": "2026-11-25T21:56:54+00:00",
+ "settings": {
+  "targets": [
+   "form_factor_aligned",
+   "form_factor_general"
+  ],
+  "digits": 10,
+  "abs_floor": "0",
+  "workers": 1,
+  "flint_threads": 1,
+  "hypergeometric_cache": 4096,
+  "include_exact": false,
+  "radial_powers": []
+ },
+ "wall_seconds": 0.008936,
+ "duplicate_jobs_removed": 0,
+ "results": [
+  {
+   "initial": {
+    "n": 3,
+    "l": 2,
+    "m": 1
+   },
+   "final": {
+    "n": 2,
+    "l": 1,
+    "m": 1
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1,
+    3
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "1.77142772723e-1",
+    "error_bound": "2.0e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "9.56812254420e-2",
+      "error_bound": "3.9e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 3,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "1.74706531796e-1",
+      "error_bound": "3.9e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.004099
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 1,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "3.75124746662e-1",
+    "error_bound": "4.1e-13",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "7.67750344143e-1",
+      "error_bound": "4.1e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.000249
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 2,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "-1.00785834937e-1",
+    "error_bound": "2.8e-13",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-2.06273673347e-1",
+      "error_bound": "1.3e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.000188
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    0,
+    2
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "-2.90452815874e-1",
+    "imag": "0",
+    "error_bound": "4.9e-13",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 0,
+     "m": 0,
+     "coefficient": {
+      "real": "2.51230828213e-1",
+      "imag": "0",
+      "error_bound": "3.8e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 2,
+     "m": 0,
+     "coefficient": {
+      "real": "-5.72817671513e-1",
+      "imag": "0",
+      "error_bound": "3.9e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.000253
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "-7.95829873344e-2",
+    "error_bound": "2.1e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-1.62878792875e-1",
+      "error_bound": "4.1e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.000229
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 1,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    0,
+    2
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "-1.02416101846e-1",
+    "imag": "0",
+    "error_bound": "4.8e-13",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 0,
+     "m": 0,
+     "coefficient": {
+      "real": "1.94731420684e-1",
+      "imag": "0",
+      "error_bound": "2.1e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 2,
+     "m": 0,
+     "coefficient": {
+      "real": "-2.49449951666e-1",
+      "imag": "0",
+      "error_bound": "1.8e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.00024
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 2,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "33/50",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1,
+    3
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "-9.53623756820e-2",
+    "error_bound": "4.2e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "8.14561622527e-2",
+      "error_bound": "2.0e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 3,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-1.81096775659e-1",
+      "error_bound": "6.9e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "0.66",
+   "seconds": 0.000246
+  },
+  {
+   "initial": {
+    "n": 3,
+    "l": 2,
+    "m": 1
+   },
+   "final": {
+    "n": 2,
+    "l": 1,
+    "m": 1
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1,
+    3
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "1.04168589902e-3",
+    "error_bound": "1.1e-15",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-8.92608241793e-4",
+      "error_bound": "4.6e-16",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 3,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "1.98005125063e-3",
+      "error_bound": "4.5e-15",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.000238
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 1,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "5.43968899928e-2",
+    "error_bound": "2.1e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "1.11331580718e-1",
+      "error_bound": "2.4e-13",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.000169
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 2,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "2.17937841060e-2",
+    "error_bound": "2.0e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "4.46043226857e-2",
+      "error_bound": "4.0e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.000158
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    0,
+    2
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "-1.65651040410e-2",
+    "imag": "0",
+    "error_bound": "1.8e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 0,
+     "m": 0,
+     "coefficient": {
+      "real": "-9.84459884360e-3",
+      "imag": "0",
+      "error_bound": "2.5e-17",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 2,
+     "m": 0,
+     "coefficient": {
+      "real": "-2.18585331682e-2",
+      "imag": "0",
+      "error_bound": "2.3e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.00031
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "1.21373455631e-2",
+    "error_bound": "1.7e-14",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "2.48409397566e-2",
+      "error_bound": "2.6e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.000194
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 1,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    0,
+    2
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "-1.00526582144e-2",
+    "imag": "0",
+    "error_bound": "5.1e-15",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 0,
+     "m": 0,
+     "coefficient": {
+      "real": "-5.99939487562e-3",
+      "imag": "0",
+      "error_bound": "2.0e-15",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 2,
+     "m": 0,
+     "coefficient": {
+      "real": "-1.32537789327e-2",
+      "imag": "0",
+      "error_bound": "1.3e-14",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.000242
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 2,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "2",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1,
+    3
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "-2.30310841399e-3",
+    "error_bound": "4.8e-15",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-7.54958571045e-4",
+      "error_bound": "1.7e-16",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 3,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-2.59158150033e-3",
+      "error_bound": "4.7e-15",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "2",
+   "seconds": 0.000247
+  },
+  {
+   "initial": {
+    "n": 3,
+    "l": 2,
+    "m": 1
+   },
+   "final": {
+    "n": 2,
+    "l": 1,
+    "m": 1
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1,
+    3
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "1.25115239437e-9",
+    "error_bound": "4.8e-21",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-1.52711694428e-9",
+      "error_bound": "2.7e-21",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 3,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "2.67608821205e-9",
+      "error_bound": "2.0e-22",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000249
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 1,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "6.14509860582e-6",
+    "error_bound": "2.8e-18",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "1.25768870526e-5",
+      "error_bound": "5.0e-18",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000197
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 2,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "2.18263372836e-6",
+    "error_bound": "1.3e-18",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "4.46709477579e-6",
+      "error_bound": "3.8e-18",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000172
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    0,
+    2
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "-1.94206260554e-7",
+    "imag": "0",
+    "error_bound": "5.2e-21",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 0,
+     "m": 0,
+     "coefficient": {
+      "real": "-1.37307827226e-7",
+      "imag": "0",
+      "error_bound": "4.7e-19",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 2,
+     "m": 0,
+     "coefficient": {
+      "real": "-2.46475262424e-7",
+      "imag": "0",
+      "error_bound": "3.7e-19",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000234
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 0,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "1.18908873120e-6",
+    "error_bound": "2.0e-18",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "2.43365251351e-6",
+      "error_bound": "4.4e-18",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000192
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 1,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    0,
+    2
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "-1.15178554748e-7",
+    "imag": "0",
+    "error_bound": "3.2e-19",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 0,
+     "m": 0,
+     "coefficient": {
+      "real": "-8.14462314375e-8",
+      "imag": "0",
+      "error_bound": "5.5e-21",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 2,
+     "m": 0,
+     "coefficient": {
+      "real": "-1.46172262051e-7",
+      "imag": "0",
+      "error_bound": "3.6e-20",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000241
+  },
+  {
+   "initial": {
+    "n": 2,
+    "l": 1,
+    "m": 0
+   },
+   "final": {
+    "n": 3,
+    "l": 2,
+    "m": 0
+   },
+   "rho": "131/100",
+   "q": "15",
+   "digits": 10,
+   "abs_floor": "0e0",
+   "l_values": [
+    1,
+    3
+   ],
+   "harmonic_m": 0,
+   "form_factor_aligned": {
+    "real": "0",
+    "imag": "-3.47566463916e-9",
+    "error_bound": "2.1e-21",
+    "error_bound_kind": "rigorous",
+    "target_met": true,
+    "exact_zero": false,
+    "working_precision_bits": 73
+   },
+   "form_factor_general": [
+    {
+     "l": 1,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-1.41789333089e-9",
+      "error_bound": "4.1e-21",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    },
+    {
+     "l": 3,
+     "m": 0,
+     "coefficient": {
+      "real": "0",
+      "imag": "-3.72863731304e-9",
+      "error_bound": "1.7e-21",
+      "error_bound_kind": "rigorous",
+      "target_met": true,
+      "exact_zero": false,
+      "working_precision_bits": 73
+     }
+    }
+   ],
+   "rho_input": "1.31",
+   "q_input": "15",
+   "seconds": 0.000221
+  }
+ ]
+}

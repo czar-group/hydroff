@@ -1,0 +1,177 @@
+{
+ "environment": {
+  "hydroff_version": "0.4.0",
+  "python_flint_version": "0.9.0",
+  "python_version": "3.12.3",
+  "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "flint_threads": 1,
+  "created_utc": "2026-11-09T20:44:44+00:00",
+  "peak_memory_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss"
+ },
+ "peak_rss_mib": 29.2,
+ "source": "Dewangan, Phys. Rep. 511 (2012) 1, Table 15, p. 83",
+ "records": [
+  {
+   "q": "0.1",
+   "n2": 5,
+   "printed": 0.007913,
+   "hydroff_scaled": 0.00791283740537806,
+   "hydroff_F": "7.0774569333313595e-4 (|error| <= 8.4e-22)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.003
+  },
+  {
+   "q": "0.1",
+   "n2": 10,
+   "printed": 0.007372,
+   "hydroff_scaled": 0.007371699617445579,
+   "hydroff_F": "2.3311361017719942e-4 (|error| <= 4.7e-21)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.1",
+   "n2": 15,
+   "printed": 0.007277,
+   "hydroff_scaled": 0.007277189905497264,
+   "hydroff_F": "1.2526415693857612e-4 (|error| <= 2.5e-21)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.001
+  },
+  {
+   "q": "0.1",
+   "n2": 50,
+   "printed": 0.007209,
+   "hydroff_scaled": 0.007209446655942234,
+   "hydroff_F": "2.0391394476077728e-5 (|error| <= 6.2e-23)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.001
+  },
+  {
+   "q": "0.1",
+   "n2": 100,
+   "printed": 0.007204,
+   "hydroff_scaled": 0.007204456836236979,
+   "hydroff_F": "7.2044568362369786e-6 (|error| <= 1.3e-23)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.002
+  },
+  {
+   "q": "0.1",
+   "n2": 500,
+   "printed": 0.007203,
+   "hydroff_scaled": 0.007202861111237497,
+   "hydroff_F": "6.4424348308866869e-7 (|error| <= 3.2e-24)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.054
+  },
+  {
+   "q": "0.2",
+   "n2": 5,
+   "printed": 0.03132,
+   "hydroff_scaled": 0.03131510815734836,
+   "hydroff_F": "2.8009084225035640e-3 (|error| <= 2.6e-20)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.2",
+   "n2": 10,
+   "printed": 0.02295,
+   "hydroff_scaled": 0.029248032931870498,
+   "hydroff_F": "9.2490401144323137e-4 (|error| <= 1.5e-21)",
+   "agrees_to_printed_digits": false,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.2",
+   "n2": 15,
+   "printed": 0.02889,
+   "hydroff_scaled": 0.028885835091528547,
+   "hydroff_F": "4.9721937000348382e-4 (|error| <= 2.1e-21)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.2",
+   "n2": 50,
+   "printed": 0.02863,
+   "hydroff_scaled": 0.028625999933984785,
+   "hydroff_F": "8.0966554686265204e-5 (|error| <= 1.4e-22)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.2",
+   "n2": 100,
+   "printed": 0.02861,
+   "hydroff_scaled": 0.028606853884590715,
+   "hydroff_F": "2.8606853884590715e-5 (|error| <= 2.0e-22)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.001
+  },
+  {
+   "q": "0.2",
+   "n2": 500,
+   "printed": 0.0286,
+   "hydroff_scaled": 0.02860073084487615,
+   "hydroff_F": "2.5581271350127224e-6 (|error| <= 2.2e-23)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.045
+  },
+  {
+   "q": "0.4",
+   "n2": 5,
+   "printed": 0.1185,
+   "hydroff_scaled": 0.11850000000000001,
+   "hydroff_F": "1.0598962213349003e-2 (|error| <= 1.7e-19)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.4",
+   "n2": 10,
+   "printed": 0.1117,
+   "hydroff_scaled": 0.11174814216934484,
+   "hydroff_F": "3.5337865354743919e-3 (|error| <= 2.0e-20)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.4",
+   "n2": 15,
+   "printed": 0.1106,
+   "hydroff_scaled": 0.11055102960294425,
+   "hydroff_F": "1.9029435402590498e-3 (|error| <= 1.2e-20)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.4",
+   "n2": 50,
+   "printed": 0.1097,
+   "hydroff_scaled": 0.10968962312100468,
+   "hydroff_F": "3.1024910533863646e-4 (|error| <= 2.7e-21)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.0
+  },
+  {
+   "q": "0.4",
+   "n2": 100,
+   "printed": 0.1096,
+   "hydroff_scaled": 0.10962606330018032,
+   "hydroff_F": "1.0962606330018032e-4 (|error| <= 2.6e-21)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.001
+  },
+  {
+   "q": "0.4",
+   "n2": 500,
+   "printed": 0.1096,
+   "hydroff_scaled": 0.10960573391030523,
+   "hydroff_F": "9.8034348698878519e-6 (|error| <= 1.9e-23)",
+   "agrees_to_printed_digits": true,
+   "seconds": 0.045
+  }
+ ]
+}
