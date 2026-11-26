@@ -57,7 +57,7 @@ On Linux, macOS and WSL, install hydroff into a virtual environment in your home
 
 If you already have a virtual or conda environment, activate it as usual and run only the `pip install` line of your block (in an environment made with uv, `uv pip install`).
 
-On Windows, with Python from python.org, `py -m pip install hydroff-1.0.0-py3-none-any.whl` (or its link) (for the source, `py -m pip install .` inside its folder) is enough; then type `py` for `python` and `py -m hydroff` for `hydroff`.
+On Windows, with Python from python.org, `py -m pip install hydroff-1.0.0-py3-none-any.whl` (or the wheel's link; for the source, `py -m pip install .` inside its folder) is enough; then type `py` for `python` and `py -m hydroff` for `hydroff`.
 
 [Manual §2](docs/manual.md#2-installation) explains each step, what to do in a new terminal, how to run Python code and the examples, and how to update or remove hydroff.
 

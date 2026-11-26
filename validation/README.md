@@ -1,6 +1,6 @@
 # Validation evidence for hydroff
 
-Run each script from `hydroff/` with the project interpreter, for example `python validation/domain_matrix.py`. Outputs go to `results/v<version>/`. hydroff 1.0.0, the first public release, differs from 0.5.0 only in documentation, comments, test names and package metadata, so the results stored for 0.5.0 hold for it. All five together take about 100 s on the development machine.
+Run each script from `hydroff/` with the project interpreter, for example `python validation/domain_matrix.py`. Outputs go to `results/v<version>/`. hydroff 1.0.0, the first public release, differs from 0.5.0 only in documentation, comments, test names and package metadata, so the results stored for 0.5.0 hold for it. The evidence behind the paper's Section 4 was rerun with 1.0.0 and is in `results/v1.0.0/`; every computed value equals the earlier one, and only run times differ. All five together take about 100 s on the development machine.
 
 | Script | Establishes | Output |
 | --- | --- | --- |

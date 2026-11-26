@@ -1,0 +1,124 @@
+{
+ "environment": {
+  "hydroff_version": "1.0.0",
+  "python_flint_version": "0.9.0",
+  "python_version": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "flint_threads": 1,
+  "created_utc": "2026-11-25T22:38:04+00:00",
+  "peak_memory_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss"
+ },
+ "worst_relative_difference": 2.678620079640714e-40,
+ "rows": [
+  {
+   "initial": [
+    40,
+    0,
+    0
+   ],
+   "final": [
+    40,
+    1,
+    0
+   ],
+   "rho": "131/100",
+   "q": "1/10",
+   "hydroff": "-2.5987073425167201579717332181876982950745846947e-4j (|error| <= 1.8e-51)",
+   "codex": {
+    "real": "0.0",
+    "imag": "-0.0002598707342516720157971733218187698295075"
+   },
+   "relative_difference": 1.5981226250655728e-40,
+   "within_bound_plus_estimate": true,
+   "hydroff_target_met": true
+  },
+  {
+   "initial": [
+    30,
+    10,
+    0
+   ],
+   "final": [
+    28,
+    12,
+    0
+   ],
+   "rho": "131/100",
+   "q": "1/2",
+   "hydroff": "-1.6675003797474367894124774796863540369365533400e-8 (|error| <= 4.1e-55)",
+   "codex": {
+    "real": "-0.00000001667500379747436789412477479686354036937",
+    "imag": "0.0"
+   },
+   "relative_difference": 2.678620079640714e-40,
+   "within_bound_plus_estimate": true,
+   "hydroff_target_met": true
+  },
+  {
+   "initial": [
+    50,
+    25,
+    3
+   ],
+   "final": [
+    50,
+    24,
+    3
+   ],
+   "rho": "131/100",
+   "q": "2",
+   "hydroff": "-2.7758567617661225204802396451256400787022517034e-60j (|error| <= 2.2e-107)",
+   "codex": {
+    "real": "0.0",
+    "imag": "-2.775856761766122520480239645125640078702e-60"
+   },
+   "relative_difference": 9.067593237046396e-41,
+   "within_bound_plus_estimate": true,
+   "hydroff_target_met": true
+  },
+  {
+   "initial": [
+    25,
+    24,
+    24
+   ],
+   "final": [
+    30,
+    29,
+    24
+   ],
+   "rho": "4/5",
+   "q": "1",
+   "hydroff": "1.6794901992791758373503209705746738790496542518e-59j (|error| <= 4.1e-106)",
+   "codex": {
+    "real": "0.0",
+    "imag": "1.679490199279175837350320970574673879050e-59"
+   },
+   "relative_difference": 2.058649703037222e-40,
+   "within_bound_plus_estimate": true,
+   "hydroff_target_met": true
+  },
+  {
+   "initial": [
+    45,
+    2,
+    1
+   ],
+   "final": [
+    44,
+    3,
+    1
+   ],
+   "rho": "1",
+   "q": "66/100",
+   "hydroff": "-4.9052726595271584584082553488578913727149705519e-6j (|error| <= 3.3e-53)",
+   "codex": {
+    "real": "0.0",
+    "imag": "-0.000004905272659527158458408255348857891372715"
+   },
+   "relative_difference": 6.003356397081225e-42,
+   "within_bound_plus_estimate": true,
+   "hydroff_target_met": true
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "environment": {
+  "hydroff_version": "1.0.0",
+  "python_flint_version": "0.9.0",
+  "python_version": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "flint_threads": 1,
+  "created_utc": "2026-11-25T22:41:04+00:00",
+  "peak_memory_method": "resource.getrusage(RUSAGE_SELF).ru_maxrss"
+ },
+ "q": "0.66",
+ "rho": "1",
+ "repetitions": 2,
+ "startup_seconds": {
+  "python_import_hydroff": 0.099
+ },
+ "note": "Every code single-threaded. hydroff cold = first pass after clear_caches(); warm = later passes, which reuse the radial integrals across m. FORTRAN drivers compiled with gfortran -O2; their time is the median of the passes after a first pass.",
+ "runs": [
+  {
+   "nmax": 10,
+   "hydroff_aligned": {
+    "transitions": 220,
+    "cold_seconds": 0.0599,
+    "warm_seconds_median": 0.0447,
+    "checksum": 3.074318800573279
+   },
+   "hydroff_perpendicular": {
+    "transitions": 220,
+    "cold_seconds": 0.0998,
+    "warm_seconds_median": 0.0872,
+    "checksum": 2.0164943877402304
+   },
+   "difofa": {
+    "transitions": 220,
+    "seconds_per_pass": 0.001831704
+   },
+   "mumupy_m1": {
+    "transitions": 220,
+    "seconds_per_pass": 0.003622235
+   },
+   "mumupy_m2": {
+    "transitions": 220,
+    "seconds_per_pass": 0.00448012
+   },
+   "mumupy_m3": {
+    "transitions": 220,
+    "seconds_per_pass": 0.004979333
+   }
+  },
+  {
+   "nmax": 20,
+   "hydroff_aligned": {
+    "transitions": 1540,
+    "cold_seconds": 0.7436,
+    "warm_seconds_median": 0.6232,
+    "checksum": 3.2389464087361626
+   },
+   "hydroff_perpendicular": {
+    "transitions": 1540,
+    "cold_seconds": 1.2969,
+    "warm_seconds_median": 1.1738,
+    "checksum": 2.071698319108264
+   },
+   "difofa": {
+    "transitions": 1540,
+    "seconds_per_pass": 0.1035217
+   },
+   "mumupy_m1": {
+    "transitions": 1540,
+    "seconds_per_pass": 0.2649041
+   },
+   "mumupy_m2": {
+    "transitions": 1540,
+    "seconds_per_pass": 0.3608117
+   },
+   "mumupy_m3": {
+    "transitions": 1540,
+    "seconds_per_pass": 0.4125567
+   }
+  },
+  {
+   "nmax": 30,
+   "hydroff_aligned": {
+    "transitions": 4960,
+    "cold_seconds": 4.3809,
+    "warm_seconds_median": 3.279,
+    "checksum": 3.2729438826946273
+   },
+   "hydroff_perpendicular": {
+    "transitions": 4960,
+    "cold_seconds": 6.7059,
+    "warm_seconds_median": 5.8515,
+    "checksum": 2.0830315196830025
+   },
+   "difofa": {
+    "transitions": 4960,
+    "seconds_per_pass": 1.277003
+   },
+   "mumupy_m1": {
+    "transitions": 4960,
+    "seconds_per_pass": 3.704212
+   },
+   "mumupy_m2": {
+    "transitions": 4960,
+    "seconds_per_pass": 5.220368
+   },
+   "mumupy_m3": {
+    "transitions": 4960,
+    "seconds_per_pass": 5.828268
+   }
+  },
+  {
+   "nmax": 40,
+   "hydroff_aligned": {
+    "transitions": 11480,
+    "cold_seconds": 14.2685,
+    "warm_seconds_median": 11.2928,
+    "checksum": 3.28522680133923
+   },
+   "hydroff_perpendicular": {
+    "transitions": 11480,
+    "cold_seconds": 22.4023,
+    "warm_seconds_median": 19.5889,
+    "checksum": 2.087119002098422
+   },
+   "difofa": {
+    "transitions": 11480,
+    "seconds_per_pass": 8.143607
+   },
+   "mumupy_m1": {
+    "transitions": 11480,
+    "seconds_per_pass": 24.96256
+   },
+   "mumupy_m2": {
+    "transitions": 11480,
+    "seconds_per_pass": 35.12184
+   },
+   "mumupy_m3": {
+    "transitions": 11480,
+    "seconds_per_pass": 39.95105
+   }
+  }
+ ],
+ "peak_rss_mib_coordinator": 85.9
+}
