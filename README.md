@@ -94,11 +94,23 @@ Batch runs use a configuration file, in any folder; the source has a sample:
 hydroff examples/run.toml -o run.json
 ```
 
-## Documentation
+Run in the source folder, this is also a test run: `run.json` should agree with the sample output `examples/run_output.json` except for the run times, the creation date and the recorded versions. The test suite needs pytest and mpmath; in the source folder, run `pip install ".[test]"` once, then `python -m pytest -q` (about 15 s).
 
-- [docs/manual.md](docs/manual.md): usage, accuracy and error bounds, configuration files, performance and limitations.
-- [examples/](examples/): runnable examples, including an application to the decay of a bound pion into a bound muon.
-- [validation/](validation/): the scripts behind the validation evidence.
+## Contents
+
+The source holds:
+
+| Path | Content |
+| --- | --- |
+| [src/hydroff/](src/hydroff/) | The package: `formfactor.py`, the form factor and `hydroff.compute`; `operators.py`, the momentum, r^k and p² form factors; `radial.py`, the exact radial integrals; `wigner.py`, exact 3j symbols; `exact.py`, exact values and their rigorous decimal enclosures; `config.py` and `cli.py`, configuration files and the `hydroff` command |
+| [docs/manual.md](docs/manual.md) | The manual: usage, accuracy and error bounds, configuration files, performance and limitations |
+| [examples/](examples/) | Runnable examples; `run.toml`, the sample configuration file, with its output `run_output.json`; [decay_rate/](examples/decay_rate/), an application to the decay of a bound pion into a bound muon |
+| [tests/](tests/) | The test suite (pytest) |
+| [validation/](validation/) | The scripts behind the validation evidence, with their results for each version in `results/v<version>/`. The `independent_codex*` folders hold independent references by numerical integration, which do not use hydroff |
+| [benchmarks/](benchmarks/) | The comparison with the double-precision programs DIFOFA and MuMuPy: `compare_codes.py`, and in `competitors/` the drivers and the build script for their FORTRAN sources, which are not included |
+| `pyproject.toml`, `MANIFEST.in` | The package metadata, and the files of the source distribution |
+| `LICENSE` | The MIT license |
+| `.github/workflows/` | The tests on Linux, Windows and macOS (`tests.yml`), and the release build (`release.yml`) |
 
 ## Citing
 
